@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mukhtar Sani | Full-Stack Developer &amp; Graphics Designer</title>
+<style>
+:root{--bg:#000;--text:#f3f4f6;--muted:#b6bcc8;--blue:#d1d5db;--panel:#171717}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--bg);color:var(--text);font-family:system-ui,Segoe UI,Roboto,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+header{position:sticky;top:0;background:var(--bg);display:flex;justify-content:center;padding:14px;z-index:5}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;border:1px solid var(--blue);border-radius:10px;padding:4px}
+nav a{padding:4px 14px;border-radius:7px}
+nav a:hover{background:var(--blue);color:#000}
+section{max-width:1100px;margin:0 auto;padding:64px 20px}
+h1{font-size:clamp(2rem,6vw,3.5rem);line-height:1.15;margin:8px 0 16px}
+h2{font-size:clamp(1.6rem,4vw,2.2rem);margin-bottom:24px}
+h3{margin-bottom:6px}
+p{color:var(--muted);margin-bottom:12px}
+.hero{display:grid;grid-template-columns:1.4fr 1fr;gap:32px;align-items:center}
+.hero img{width:100%;max-width:320px;justify-self:center;border-radius:16px}
+.btn{display:inline-block;background:var(--blue);color:#000;font-weight:700;padding:10px 20px;border:0;border-radius:12px;cursor:pointer;font-size:1rem;margin:8px 8px 0 0}
+.btn.line{background:none;color:var(--blue);border:1px solid var(--blue)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:24px}
+.card{background:var(--panel);border:1px solid #333;border-radius:14px;padding:20px}
+.stats{text-align:center}
+.stats strong{display:block;font-size:2rem;color:var(--blue)}
+form{display:grid;gap:12px;max-width:520px}
+input,textarea{width:100%;background:var(--panel);color:var(--text);border:1px solid #374151;border-radius:8px;padding:12px;font:inherit}
+footer{text-align:center;padding:24px;border-top:1px solid #1f2937;color:var(--muted)}
+@media (max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){
+  .hero{grid-template-columns:1fr;text-align:center}
+  .hero img{order:-1;max-width:220px}
+  .grid{grid-template-columns:1fr}
+  section{padding:44px 16px}
+  nav a{padding:4px 9px;font-size:.9rem}
+}
+.center{text-align:center}
+.four{grid-template-columns:repeat(4,1fr)}
+.card{text-align:left}
+ul{list-style:none;border-top:1px solid #333;padding-top:8px}
+li,.tags span{border:1px solid #333;border-radius:8px;padding:6px 10px;font-size:.85rem}
+li{margin-top:8px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.steps b{background:var(--blue);color:#000;border-radius:6px;padding:4px 8px;margin-right:10px}
+.stats{text-align:center}
+.hero img{filter:grayscale(1)}
+@media (max-width:900px){.grid,.four{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.grid,.four{grid-template-columns:1fr}.grid.stats{grid-template-columns:repeat(3,1fr);font-size:.8rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section id="home" class="hero">
+  <div>
+    <h3>I am Mukhtar Sani</h3>
+    <h1>Full-stack developer<br>&amp; graphics designer</h1>
+    <p>I build reliable software, clean interfaces and graphics that stand out.</p>
+    <a class="btn" href="Resume.pdf" download>Download CV</a>
+    <a class="btn line" href="#contact">Hire me</a>
+  </div>
+  <img src="img/me.png" alt="Portrait of Mukhtar Sani">
+</section>
+
+<section id="services" class="center">
+<h2>Services</h2>
+<p>Websites and graphics that look clean on every screen</p>
+<div class="grid four">
+<article class="card"><h3>Graphics design</h3><p>Logos, flyers and social media graphics that carry your message clearly.</p><ul><li>Logo and branding</li><li>Flyers and posters</li></ul></article>
+<article class="card"><h3>UI/UX design</h3><p>Clear, user-focused layouts with simple navigation and strong visual order.</p><ul><li>Modern layouts</li><li>Responsive design</li></ul></article>
+<article class="card"><h3>Frontend development</h3><p>Responsive interfaces built with HTML, CSS and JavaScript.</p><ul><li>Clean HTML and CSS</li><li>Smooth interactions</li></ul></article>
+<article class="card"><h3>Backend development</h3><p>Reliable server-side features with PHP, MySQL and Node.js.</p><ul><li>Database setup</li><li>Scalable applications</li></ul></article>
+</div>
+</section>
+
+<section id="about" class="center">
+<h2>About me</h2>
+<h3>Full Stack Developer</h3>
+<p>I am Mukhtar, a passionate full-stack web developer with expertise in building scalable, high-performance web applications. I specialize in HTML, CSS, JavaScript and modern web technologies.</p>
+<p>My journey in web development started with curiosity about how things work on the internet. Today I craft efficient code and beautiful user interfaces that solve real problems and deliver exceptional user experiences.</p>
+<p>I also do graphics design, including logos, flyers and social media graphics.</p>
+<div class="grid">
+<div class="card"><h3>Frontend</h3><p>HTML, CSS, JavaScript</p></div>
+<div class="card"><h3>Backend</h3><p>PHP, MySQL, Node.js</p></div>
+<div class="card"><h3>Design</h3><p>CSS, Tailwind CSS, UI/UX, graphics design</p></div>
+</div>
+<h3>My approach</h3>
+<div class="grid steps">
+<div class="card"><b>01</b>Understand users and goals</div>
+<div class="card"><b>02</b>Design clean layouts and graphics</div>
+<div class="card"><b>03</b>Build responsive experiences</div>
+</div>
+<div class="grid stats"><div><strong>3+</strong>Years of experience</div><div><strong>15+</strong>Projects completed</div><div><strong>8+</strong>Clients served</div></div>
+</section>
+
+<section id="skills" class="center">
+<h2>Skills</h2>
+<div class="grid four">
+<div class="card"><h3>Frontend</h3><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Tailwind CSS</span></div></div>
+<div class="card"><h3>Backend</h3><div class="tags"><span>PHP</span><span>MySQL</span><span>Node.js</span></div></div>
+<div class="card"><h3>Graphics design</h3><div class="tags"><span>Logos</span><span>Flyers</span><span>Posters</span><span>Social media</span></div></div>
+<div class="card"><h3>Interface design</h3><div class="tags"><span>UI/UX</span><span>Responsive layouts</span></div></div>
+</div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="grid">
+    <article class="card"><h3>The Thing Store</h3><p>An online bag shop built with PHP.</p></article>
+    <article class="card"><h3>Project two</h3><p>Describe the problem, what you built and the tools used.</p></article>
+    <article class="card"><h3>Project three</h3><p>Describe the problem, what you built and the tools used.</p></article>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <address style="font-style:normal;margin-bottom:20px">
+    <p><strong>Address:</strong> No 87 Arkilla Nassarawa</p>
+    <p><strong>Phone:</strong> 07026078470</p>
+    <p><strong>Email:</strong> sanimukhtar274@gmail.com</p>
+  </address>
+  <form action="mailto:you@example.com" method="post" enctype="text/plain">
+    <input name="name" placeholder="Your name" aria-label="Your name" required>
+    <input type="email" name="email" placeholder="Your email" aria-label="Your email" required>
+    <textarea name="message" rows="5" placeholder="Your message" aria-label="Your message" required></textarea>
+    <button class="btn" type="submit">Send message</button>
+  </form>
+</section>
+
+<footer>&copy; 2026 Mukhtar Sani</footer>
+</body>
+</html>
